@@ -8,6 +8,9 @@ LOGOUT_BUTTON = (By.XPATH, "//button[contains(text(), 'Выйти')]")
 POST_ADS_BUTTON = (By.XPATH, "//button[text() = 'Разместить объявление']")
 PUBLISH_BUTTON = (By.XPATH, "//button[contains(@class, 'inButtonText') and contains(., 'Опубликовать')]")
 NEXT_PAGE_BUTTON = (By.CSS_SELECTOR, "button.arrowButton.arrowButton--right")
+PROFILE_BUTTON = (By.XPATH, "//button[@class='circleSmall']")
+LOGIN_REQUIRED_MODAL_TITLE = (By.XPATH, "//h1[contains(text(), 'Чтобы разместить объявление, авторизуйтесь')]")
+SEARCH_INPUT = (By.CSS_SELECTOR, "input[placeholder='Я хочу купить...']")
 
 FIELD_EMAIL = (By.NAME, "email")
 FIELD_PASSWORD = (By.NAME, "password")
@@ -15,7 +18,7 @@ FIELD_SUBMIT_PASSWORD = (By.NAME, "submitPassword")
 
 USER_DISPLAY_NAME = (By.CSS_SELECTOR, "h3.profileText.name")
 
-AVATAR = (By.CLASS_NAME, "circleSmall")
+AVATAR = (By.CSS_SELECTOR, "button.circleSmall")
 
 ERROR_MESSAGE = (By.XPATH, "//div[.//input[@name='email']]//*[contains(text(), 'Ошибка')]")
 
@@ -47,3 +50,7 @@ CHOICE_OF_CITY = (By.XPATH, """
 RADIOBUTTON_BU = (By.XPATH, "//div[@class='radioUnput_inputRegular__FbVbr']")
 
 CREATED_PRODUCT_CHECK = (By.XPATH, "//div[contains(@class, 'card') and .//h2[contains(@class, 'h2')]]")
+
+NAME_OF_CARD = (By.XPATH, "//input[@placeholder='Название']")
+TEXT_OF_CARD = (By.XPATH, "//textarea[@placeholder='Описание товара']")
+PRICE_OF_CARD = (By.XPATH, "//input[@placeholder='Стоимость']")
